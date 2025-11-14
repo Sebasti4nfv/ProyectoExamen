@@ -6,6 +6,6 @@ public class ProjectRiskAnalyzer {
         if (delayDays > 10 || extraCost > 1000) {
             return "ALTO";
         }
-        return "BAJO";
+        return "BAJISIMO";
     }
 }
